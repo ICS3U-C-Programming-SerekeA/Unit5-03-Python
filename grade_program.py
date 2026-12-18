@@ -2,12 +2,14 @@
 # Created by: sereke asfeday
 # Created on: 09, December 2026
 # This program asks the user for their level and then it gives them their grade estimate.
-print("This is Grade Program. Enter the level (1- to 4+) you want converted to percentage your level.")
+print(
+    "This is Grade Program. Enter the level (1- to 4+) you want converted to percentage your level."
+)
 
 
 def calc_mark(level):
     # Here is where we get user input and calculate the grade based on the level
-    
+
     if level == "4+":
         return "97.5%"
     elif level == "4":
@@ -34,6 +36,7 @@ def calc_mark(level):
         return "51.0%"
     else:
         print(f" {level} is not a valid level.")
+
 
 def main():
     # This function is the main function of the program
